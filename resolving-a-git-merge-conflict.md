@@ -3,7 +3,7 @@ date: 2026-12-14
 track: CORE
 skills: [Git & version control]
 source: Pro Git, ch. 3.2 "Basic Branching and Merging"
-published: false
+published: true
 tags: [til]
 ---
 
@@ -18,8 +18,8 @@ Resolved a quick demo where two branches merge with changes made to the same dat
 			| - Conflict resolved (one change selected over the other)
 			|\ - Merge conflict at same line on both files
 			| \ - Attempt to merge
-Change made	|  |
-in main	 -  |  | - Change made in Staging (same line)
+Change made in main -	|  |
+			|  | - Change made in Staging (same line)
 			| /
 			|/  - New branch created Staging
 			|
