@@ -4,7 +4,7 @@ track: AI
 skills:
   - Context engineering (CLAUDE.md, memory, skills)
 source:
-published: false
+published: true
 tags:
   - til
 ---
