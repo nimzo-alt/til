@@ -5,3 +5,5 @@ This is a record of things I walk through in a focused manner and spend a short 
 ## Notes
 - [resolving a git Merge Conflict](./notes/resolving-a-git-merge-conflict.md)
 - [CLAUDE.md and Memory](./notes/claude-md-and-memory.md)
+- [Creating a public repository](./notes/creating-a-public-repository.md)
+- [Git restore, revert and confidently undoing changes](./notes/git-restore-revert-and-confidently-undoing-changes.md)
